@@ -1,6 +1,9 @@
 {
-  "name": "@maple-billing/csv-import-react",
+  "name": "@getmeasure/csv-import-react",
   "version": "1.0.23",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Open-source CSV and XLS/XLSX file importer for React and JavaScript",
   "main": "build/index.js",
   "module": "build/index.esm.js",
